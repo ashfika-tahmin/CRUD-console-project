@@ -87,3 +87,7 @@ An admin can:
 - Activate or deactivate a user.
 - Delete a user or any blog.
 - Log out.
+
+##Attachment video link :
+
+https://drive.google.com/file/d/1m72P-cohyAn8BUVXnf_DyZVzP9_mxLnI/view?usp=sharing
